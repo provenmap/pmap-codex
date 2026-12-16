@@ -2,7 +2,7 @@
 category: author
 description: "Author · WRITE-CAPABLE: Adopt an architecture decision — normalize it, measure the estate against it, land the decision record plus per-app remediation work items"
 argument-hint: "[decision material or file]"
-allowed-tools: Read, AskUserQuestion, Bash(node:*), mcp__plugin_pmap-workspace_provenmap__*
+allowed-tools: Read, Write, AskUserQuestion, Bash(node:*), mcp__plugin_pmap-workspace_provenmap__*
 ---
 
 Turn a decision written elsewhere into governance: normalized record → a Decision work item (the

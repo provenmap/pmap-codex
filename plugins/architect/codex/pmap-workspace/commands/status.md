@@ -6,8 +6,10 @@ next-steps: none
 ---
 
 Report whether this session can reach the ProvenMap MCP server: endpoint, token presence
-(masked), a live `tools/list` probe, the token's scope — and the working copy (this token's
-uncommitted changes, live from the server; web-app edits live in a separate session).
+(masked), a live `tools/list` probe, the token's scope, the workspace it reaches, whether the
+host's own `provenmap` MCP entry uses the same token and endpoint as the scripts (it warns when
+they differ) — and the working copy (this token's uncommitted changes, live from the server;
+web-app edits live in a separate session).
 
 ## Workflow
 

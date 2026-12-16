@@ -2,7 +2,7 @@
 category: explore
 description: "Explore · Orient on a ProvenMap board and work it — explore, analyze, and make governed edits"
 argument-hint: "[board-slug]"
-allowed-tools: Read, AskUserQuestion, Bash(node:*), mcp__plugin_pmap-workspace_provenmap__*
+allowed-tools: Read, Write, AskUserQuestion, Bash(node:*), mcp__plugin_pmap-workspace_provenmap__*
 ---
 
 Open an architect working session: orient on the board, then follow the architect's lead. First

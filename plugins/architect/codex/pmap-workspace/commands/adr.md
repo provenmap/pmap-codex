@@ -2,7 +2,7 @@
 category: author
 description: "Author · WRITE-CAPABLE: Write an architecture decision (ADR) — grill the context, options and consequences, anchor it where it applies, land it as a Decision work item and propose it"
 argument-hint: "[board-slug | decision material]"
-allowed-tools: Read, AskUserQuestion, Bash(node:*), mcp__plugin_pmap-workspace_provenmap__*
+allowed-tools: Read, Write, AskUserQuestion, Bash(node:*), mcp__plugin_pmap-workspace_provenmap__*
 ---
 
 Write a decision the team is making now as an ADR: a work item of type `decision`, born a draft

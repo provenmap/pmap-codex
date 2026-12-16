@@ -2,7 +2,7 @@
 category: author
 description: "Author · WRITE-CAPABLE: Guided work item authoring — pull the surrounding context, grill the gaps, land a well-grounded draft work item"
 argument-hint: "[board-slug]"
-allowed-tools: Read, AskUserQuestion, Bash(node:*), mcp__plugin_pmap-workspace_provenmap__*
+allowed-tools: Read, Write, AskUserQuestion, Bash(node:*), mcp__plugin_pmap-workspace_provenmap__*
 ---
 
 Capture what the org wants as a work item — from prose, a file shared in this session, or a bound
