@@ -2,7 +2,7 @@
 category: connect
 description: "Account · Disconnect this project from ProvenMap (clears local credentials)"
 argument-hint: "[--purge]"
-allowed-tools: Bash
+allowed-tools: Bash(node:*)
 ---
 
 Disconnect this codebase from ProvenMap: the credential is revoked on

@@ -1,9 +1,8 @@
 ---
 category: map
 description: "Map · Analyze codebase architecture with layered board support"
-argument-hint:
-  [--clean | --drill <parent>/<node> | --deeper <folder> | --board <slug> | --all | --auto | --scheduled]
-allowed-tools: Read, Glob, Grep, Write, Bash(node:*, git:*), AskUserQuestion, Task
+argument-hint: "[--clean | --drill <parent>/<node> | --deeper <folder> | --board <slug> | --all | --auto | --scheduled]"
+allowed-tools: Read, Glob, Grep, Write, Bash(node:*), AskUserQuestion, Task
 ---
 
 Every `display` verbatim; branch only on exit codes and named fields.

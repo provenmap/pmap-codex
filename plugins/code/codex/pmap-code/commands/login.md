@@ -2,7 +2,7 @@
 category: connect
 description: "Account · Sign in to ProvenMap in the browser and pick a board (no copy-paste)"
 argument-hint: "[switch] [server-url]"
-allowed-tools: Bash
+allowed-tools: Bash(node:*)
 ---
 
 Sign in to ProvenMap for this codebase through the browser —
@@ -46,7 +46,7 @@ Requests a one-time code, opens the browser (best-effort). A bound project
 re-authenticates to its board; `--rebind` (`switch`) unlocks the full picker:
 
 ```bash
-node ${PLUGIN_ROOT}/scripts/pmap-login.js --start --host codex --domain code --plugin-version 1.4.360   # add --rebind only for /login switch
+node ${PLUGIN_ROOT}/scripts/pmap-login.js --start --host codex --domain code --plugin-version 1.4.361   # add --rebind only for /login switch
 # add --base-url <url> when the user's argument is an http(s) URL
 ```
 

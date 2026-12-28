@@ -1,7 +1,7 @@
 ---
 category: map
 description: "Map · Ground the board in this repo's documents — mirror the authored board (or read the analysed one), link evidence, report drift"
-argument-hint: [--board <slug> | --scheduled]
+argument-hint: "[--board <slug> | --scheduled]"
 allowed-tools: Read, Glob, Grep, Write, Bash(node:*), AskUserQuestion
 ---
 

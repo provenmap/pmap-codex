@@ -1,7 +1,7 @@
 ---
 category: map
 description: "Map · Sync architecture analysis to ProvenMap"
-argument-hint: [--board <slug> | --all]
+argument-hint: "[--board <slug> | --all]"
 allowed-tools: Read, Bash(node:*), AskUserQuestion
 ---
 

@@ -1,8 +1,8 @@
 ---
 category: build
 description: "Build · Compile the accepted architecture decisions (ADRs) that govern this app into skills your agent loads. WRITE-CAPABLE: writes ADR skill files; replaces local edits to them."
-argument-hint: [--check]
-allowed-tools: Read, Bash, AskUserQuestion
+argument-hint: "[--check]"
+allowed-tools: Read, Bash(node:*), AskUserQuestion
 ---
 
 Pull the accepted ADRs that govern this app and compile each into a skill; remove the skills of ADRs since deprecated or superseded. A compiled ADR is the decision's words: a local edit is replaced, and a wrong rule is fixed by a superseding ADR, never here. Proposed decisions never reach the repo.

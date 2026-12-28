@@ -2,7 +2,7 @@
 category: map
 description: "Map · Extract a code aspect (database schema, API surface, API clients, frontend pages, event catalog, logging, or analytics events) onto the bound board"
 argument-hint: "[--aspect <kind> | --db | --api] [--mode replace|merge] [--comparisons all|none] [--scheduled] [--dry-run] [--no-verify] [--force]"
-allowed-tools: Read, Glob, Grep, Write, Bash(node:*, git:*), AskUserQuestion, Task
+allowed-tools: Read, Glob, Grep, Write, Bash(node:*), AskUserQuestion, Task
 ---
 
 Print every `display` verbatim; branch only on exit codes and named JSON fields.

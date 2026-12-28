@@ -1,8 +1,8 @@
 ---
 category: build
 description: "Build · Compile this project's ProvenMap skills into the repo. WRITE-CAPABLE: writes IDE-native skill files (never overwrites your local edits)."
-argument-hint: [--status]
-allowed-tools: Read, Bash, AskUserQuestion
+argument-hint: "[--status]"
+allowed-tools: Read, Bash(node:*), AskUserQuestion
 ---
 
 Fetch this project's composed external skills and auxiliary agent-context files into the repo without overwriting local edits. Details: `${PLUGIN_ROOT}/knowledge/provenmap-integration/SKILL.md`.

@@ -1,7 +1,7 @@
 ---
 category: connect
 description: "Account · Configure ProvenMap credentials and settings"
-allowed-tools: Read, Write, Bash, AskUserQuestion
+allowed-tools: Read, Write, Bash(node:*), AskUserQuestion
 ---
 
 Manual ProvenMap setup — for CI, or when `/login`'s browser flow isn't available.

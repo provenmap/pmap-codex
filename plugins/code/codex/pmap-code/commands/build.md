@@ -1,8 +1,8 @@
 ---
 category: build
 description: "Build · Build the app from the platform's spec — compiled skills, work items, board design, aspect contracts. WRITE-CAPABLE: creates and edits project files (after you approve the plan)"
-argument-hint: [--plan | <focus prompt>]
-allowed-tools: Read, Glob, Grep, Edit, Write, Bash, AskUserQuestion
+argument-hint: "[--plan | <focus prompt>]"
+allowed-tools: Read, Glob, Grep, Edit, Write, Bash(node:*), AskUserQuestion
 ---
 
 **Write-capable.** No project file is created or edited before the user approves the plan (Step 3); always show what changed.

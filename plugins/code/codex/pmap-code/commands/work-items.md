@@ -1,8 +1,8 @@
 ---
 category: build
 description: "Build · Pull architect-authored work items for your board and implement them here. WRITE-CAPABLE: edits project files, with your approval at each step"
-argument-hint: [<workItemId> | --list]
-allowed-tools: Read, Glob, Grep, Edit, Write, Bash, AskUserQuestion
+argument-hint: "[<workItemId> | --list]"
+allowed-tools: Read, Glob, Grep, Edit, Write, Bash(node:*), AskUserQuestion
 ---
 
 **Write-capable.** No edit before the user approves the plan; show every change; no resolution before they see the outcome and say yes.

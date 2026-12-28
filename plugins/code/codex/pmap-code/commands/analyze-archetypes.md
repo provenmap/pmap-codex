@@ -1,8 +1,8 @@
 ---
 category: advanced
 description: Customize the archetype vocabulary — scan for gaps in the catalogue and propose the missing archetypes
-argument-hint: [--dry-run | --skip-submit | --force | --replace]
-allowed-tools: Read, Glob, Grep, Write, Bash(node:*, git:*), AskUserQuestion
+argument-hint: "[--dry-run | --skip-submit | --force | --replace]"
+allowed-tools: Read, Glob, Grep, Write, Bash(node:*), AskUserQuestion
 ---
 
 Customize the **vocabulary**: scan the codebase for component categories, compare them with the server's archetype catalogue, and propose what is missing for human approval. **Optional** — `/analyze` never requires it; the `archetype-analysis` skill says when to run it and what makes a good proposal.

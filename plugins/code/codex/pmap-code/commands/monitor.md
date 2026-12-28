@@ -2,7 +2,7 @@
 category: operate
 description: "Operate · Correlate monitoring signals (errors, logs, cloud costs, issues) with your architecture board and push findings as insights"
 argument-hint: "[setup [<what to watch>] | --scheduled | --input <signals-file> | <focus prompt>]"
-allowed-tools: Read, Glob, Grep, Edit, Write, Bash(node:*), Bash(gh:*), Bash(aws:*), AskUserQuestion
+allowed-tools: Read, Glob, Grep, Write, Bash(node:*), Bash(gh issue list:*), Bash(aws ce get-anomalies:*), Bash(aws ce get-cost-and-usage:*), AskUserQuestion
 ---
 
 Print every `display` verbatim; branch only on exit codes and named fields.
