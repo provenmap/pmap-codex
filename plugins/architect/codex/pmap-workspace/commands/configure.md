@@ -4,9 +4,8 @@ description: "Account · Manual MCP token setup — generate a token in ProvenMa
 allowed-tools: Bash(node:*), AskUserQuestion
 ---
 
-One-time manual connection setup. The plugin ships an MCP server declaration (`.mcp.json`) that
-reads the token from the `PMAP_MCP_TOKEN` environment variable — configuration is: generate a token,
-put it in the environment, verify. This manual path stays first-class (the only path on
+One-time manual connection setup with a token from the `PMAP_MCP_TOKEN` environment variable:
+generate a token, put it in the environment, verify. This manual path stays first-class (the only path on
 hosts we can't script, or when you lack the admin permission the `/login` approve requires).
 
 > **Faster option:** `/login` signs you in through the browser, generates the token there, and
